@@ -1,0 +1,14 @@
+C:\anilist-test>py -m pytest test_anilist_fav.py -v
+================================================= test session starts =================================================
+platform win32 -- Python 3.13.7, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\Rafin\AppData\Local\Programs\Python\Python313\python.exe
+cachedir: .pytest_cache
+rootdir: C:\anilist-test
+collected 5 items
+
+test_anilist_fav.py::test_add_anime_to_favorites PASSED                                                          [ 20%]
+test_anilist_fav.py::test_add_manga_to_favorites PASSED                                                          [ 40%]
+test_anilist_fav.py::test_add_character_to_favorites PASSED                                                      [ 60%]
+test_anilist_fav.py::test_update_favorites_order PASSED                                                          [ 80%]
+test_anilist_fav.py::test_remove_anime_from_favorites PASSED                                                     [100%]
+
+============================================ 5 passed in 73.49s (0:01:13) =============================================
