@@ -1,0 +1,10 @@
+C:\anilist-test>py -m pytest test_anilist_fav.py -k "test_update_favorites_order" -v
+================================================= test session starts =================================================
+platform win32 -- Python 3.13.7, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\Rafin\AppData\Local\Programs\Python\Python313\python.exe
+cachedir: .pytest_cache
+rootdir: C:\anilist-test
+collected 5 items / 4 deselected / 1 selected
+
+test_anilist_fav.py::test_update_favorites_order PASSED                                                          [100%]
+
+========================================== 1 passed, 4 deselected in 14.38s ===========================================
