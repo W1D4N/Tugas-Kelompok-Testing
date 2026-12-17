@@ -1,0 +1,293 @@
+{
+  "info": {
+    "_postman_id": "15d34720-6e5d-4388-bec8-9c595e4fde80",
+    "name": "My Collection",
+    "description": "### Welcome to Postman! This is your first collection. \n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests\n• Test your API in real-world scenarios\n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60796736",
+    "_collection_link": "https://go.postman.co/collection/60796736-15d34720-6e5d-4388-bec8-9c595e4fde80?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "API-1",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Successful POST request\", function () {",
+              "    pm.expect(pm.response.code).to.be.oneOf([200, 201]);",
+              "});",
+              ""
+            ]
+          }
+        }
+      ],
+      "protocolProfileBehavior": {
+        "disableCookies": false,
+        "followRedirects": true,
+        "maxResponseSize": 52428800,
+        "protocolVersion": "auto",
+        "strictSSL": false
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_0r90}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "graphql",
+          "graphql": {
+            "query": "mutation ($mediaId: Int, $status: MediaListStatus) {\r\n  SaveMediaListEntry(mediaId: $mediaId, status: $status) {\r\n    id\r\n    mediaId\r\n    status\r\n    progress\r\n    score\r\n  }\r\n}",
+            "variables": "{\r\n  \"mediaId\": 154587,\r\n  \"status\": \"PLANNING\"\r\n}"
+          }
+        },
+        "url": {
+          "raw": "https://graphql.anilist.co",
+          "protocol": "https",
+          "host": [
+            "graphql",
+            "anilist",
+            "co"
+          ]
+        },
+        "description": "This is a POST request, submitting data to an API via the request body. This request submits JSON data, and the data is reflected in the response.\n\nA successful POST request typically returns a `200 OK` or `201 Created` response code."
+      },
+      "response": []
+    },
+    {
+      "name": "API-2",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Successful POST request\", function () {",
+              "    pm.expect(pm.response.code).to.be.oneOf([200, 201]);",
+              "});",
+              ""
+            ]
+          }
+        }
+      ],
+      "protocolProfileBehavior": {
+        "disableCookies": false,
+        "followRedirects": true,
+        "maxResponseSize": 52428800,
+        "protocolVersion": "auto",
+        "strictSSL": false
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_0r90}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "graphql",
+          "graphql": {
+            "query": "mutation ($id: Int, $status: MediaListStatus) {\r\n  SaveMediaListEntry(id: $id, status: $status) {\r\n    id\r\n    mediaId\r\n    status\r\n  }\r\n}",
+            "variables": "{\r\n  \"id\": 618246035,\r\n  \"status\": \"CURRENT\"\r\n}"
+          }
+        },
+        "url": {
+          "raw": "https://graphql.anilist.co",
+          "protocol": "https",
+          "host": [
+            "graphql",
+            "anilist",
+            "co"
+          ]
+        },
+        "description": "This is a POST request, submitting data to an API via the request body. This request submits JSON data, and the data is reflected in the response.\n\nA successful POST request typically returns a `200 OK` or `201 Created` response code."
+      },
+      "response": []
+    },
+    {
+      "name": "API-3",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Successful POST request\", function () {",
+              "    pm.expect(pm.response.code).to.be.oneOf([200, 201]);",
+              "});",
+              ""
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_03ir}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "graphql",
+          "graphql": {
+            "query": "mutation ($id: Int, $progress: Int) {\r\n  SaveMediaListEntry(id: $id, progress: $progress) {\r\n    id\r\n    mediaId\r\n    status\r\n    progress\r\n  }\r\n}",
+            "variables": "{\r\n  \"id\": 618246035,\r\n  \"progress\": 5\r\n}"
+          }
+        },
+        "url": {
+          "raw": "https://graphql.anilist.co",
+          "protocol": "https",
+          "host": [
+            "graphql",
+            "anilist",
+            "co"
+          ]
+        },
+        "description": "This is a POST request, submitting data to an API via the request body. This request submits JSON data, and the data is reflected in the response.\n\nA successful POST request typically returns a `200 OK` or `201 Created` response code."
+      },
+      "response": []
+    },
+    {
+      "name": "API-4",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Successful POST request\", function () {",
+              "    pm.expect(pm.response.code).to.be.oneOf([200, 201]);",
+              "});",
+              ""
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_03ir}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "graphql",
+          "graphql": {
+            "query": "mutation ($id: Int, $score: Float) {\r\n  SaveMediaListEntry(id: $id, score: $score) {\r\n    id\r\n    mediaId\r\n    score\r\n  }\r\n}",
+            "variables": "{\r\n  \"id\": 618246035,\r\n  \"score\": 85\r\n}"
+          }
+        },
+        "url": {
+          "raw": "https://graphql.anilist.co",
+          "protocol": "https",
+          "host": [
+            "graphql",
+            "anilist",
+            "co"
+          ]
+        },
+        "description": "This is a POST request, submitting data to an API via the request body. This request submits JSON data, and the data is reflected in the response.\n\nA successful POST request typically returns a `200 OK` or `201 Created` response code."
+      },
+      "response": []
+    },
+    {
+      "name": "API-5",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Successful POST request\", function () {",
+              "    pm.expect(pm.response.code).to.be.oneOf([200, 201]);",
+              "});",
+              ""
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_03ir}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "graphql",
+          "graphql": {
+            "query": "mutation ($id: Int) {\r\n  DeleteMediaListEntry(id: $id) {\r\n    deleted\r\n  }\r\n}",
+            "variables": "{\r\n  \"id\": 618246035\r\n}"
+          }
+        },
+        "url": {
+          "raw": "https://graphql.anilist.co",
+          "protocol": "https",
+          "host": [
+            "graphql",
+            "anilist",
+            "co"
+          ]
+        },
+        "description": "This is a POST request, submitting data to an API via the request body. This request submits JSON data, and the data is reflected in the response.\n\nA successful POST request typically returns a `200 OK` or `201 Created` response code."
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "json_web_token_15zl",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_0bnn",
+      "secret": true
+    },
+    {
+      "key": "auth_secret_0r90",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_064s",
+      "secret": true
+    },
+    {
+      "key": "auth_secret_03ir",
+      "secret": true
+    }
+  ]
+}
