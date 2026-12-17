@@ -1,0 +1,16 @@
+{
+    "data": {
+        "ToggleFavourite": {
+            "manga": {
+                "nodes": [
+                    {
+                        "id": 30013,
+                        "title": {
+                            "romaji": "ONE PIECE"
+                        }
+                    }
+                ]
+            }
+        }
+    }
+}
