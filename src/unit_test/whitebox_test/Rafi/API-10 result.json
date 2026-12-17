@@ -1,0 +1,34 @@
+{
+    "data": {
+        "UpdateFavouriteOrder": {
+            "anime": {
+                "nodes": [
+                    {
+                        "id": 182255,
+                        "title": {
+                            "romaji": "Sousou no Frieren 2nd Season"
+                        }
+                    },
+                    {
+                        "id": 154587,
+                        "title": {
+                            "romaji": "Sousou no Frieren"
+                        }
+                    },
+                    {
+                        "id": 131586,
+                        "title": {
+                            "romaji": "86: Eighty Six Part 2"
+                        }
+                    },
+                    {
+                        "id": 116589,
+                        "title": {
+                            "romaji": "86: Eighty Six"
+                        }
+                    }
+                ]
+            }
+        }
+    }
+}
