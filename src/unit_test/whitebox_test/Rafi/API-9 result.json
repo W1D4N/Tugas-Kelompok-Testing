@@ -1,0 +1,16 @@
+{
+    "data": {
+        "ToggleFavourite": {
+            "characters": {
+                "nodes": [
+                    {
+                        "id": 1,
+                        "name": {
+                            "full": "Spike Spiegel"
+                        }
+                    }
+                ]
+            }
+        }
+    }
+}
