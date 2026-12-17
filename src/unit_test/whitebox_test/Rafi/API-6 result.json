@@ -1,0 +1,22 @@
+{
+    "data": {
+        "ToggleFavourite": {
+            "anime": {
+                "nodes": [
+                    {
+                        "id": 1,
+                        "title": {
+                            "romaji": "Cowboy Bebop"
+                        }
+                    },
+                    {
+                        "id": 15125,
+                        "title": {
+                            "romaji": "Teekyuu"
+                        }
+                    }
+                ]
+            }
+        }
+    }
+}
