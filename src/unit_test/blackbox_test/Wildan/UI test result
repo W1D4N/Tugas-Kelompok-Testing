@@ -1,0 +1,27 @@
+Result UI Test Anilist
+E:\Project UI Testing>py test_anilist_ui.py
+test_1_add_anime_to_list (__main__.test_1_add_anime_to_list)
+UI-1: Add Anime to List ... [PASS] UI-1: Girls und Panzer was added to the list successfully.
+ok
+
+test_2_update_anime_status (__main__.test_2_update_anime_status)
+UI-2: Update Anime Status ... [PASS] UI-2: Anime status was changed to Completed successfully.
+ok
+
+test_3_update_episode_progress (__main__.test_3_update_episode_progress)
+UI-3: Update Episode Progress ... [PASS] UI-3: Episode progress increased from 1 to 2.
+ok
+
+test_4_update_anime_score (__main__.test_4_update_anime_score)
+UI-4: Update Anime Score ... [PASS] UI-4: Anime score was changed to 9 successfully.
+ok
+
+test_5_delete_anime_from_list (__main__.test_5_delete_anime_from_list)
+UI-5: Delete Anime from List ... [PASS] UI-5: Girls und Panzer was deleted from the list successfully.
+ok
+
+
+----------------------------------------------------------------------
+Ran 5 tests in 172.061s
+
+OK
