@@ -1,0 +1,10 @@
+C:\anilist-test>py -m pytest test_e2e_001.py -v
+================================================= test session starts =================================================
+platform win32 -- Python 3.13.7, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\Rafin\AppData\Local\Programs\Python\Python313\python.exe
+cachedir: .pytest_cache
+rootdir: C:\anilist-test
+collected 1 item
+
+test_e2e_001.py::test_e2e_001_login_and_add_anime_to_list PASSED                                                 [100%]
+
+================================================= 1 passed in 17.24s ==================================================
